@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab02-Teslin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0aeee0314a9126a5ad31df455816863b5d048ccf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+921506ba74f25f7ecee6ce446b65136c096e334b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab02-Teslin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab02-Teslin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
