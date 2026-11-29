@@ -1,0 +1,16 @@
+C:\Users\Benja\Documents\Lab02-Teslin\bin\Debug\net11.0\Lab02-Teslin.exe
+C:\Users\Benja\Documents\Lab02-Teslin\bin\Debug\net11.0\Lab02-Teslin.deps.json
+C:\Users\Benja\Documents\Lab02-Teslin\bin\Debug\net11.0\Lab02-Teslin.runtimeconfig.json
+C:\Users\Benja\Documents\Lab02-Teslin\bin\Debug\net11.0\Lab02-Teslin.runtimeconfig.dev.json
+C:\Users\Benja\Documents\Lab02-Teslin\bin\Debug\net11.0\Lab02-Teslin.dll
+C:\Users\Benja\Documents\Lab02-Teslin\bin\Debug\net11.0\Lab02-Teslin.pdb
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.AssemblyInfoInputs.cache
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.AssemblyInfo.cs
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.csproj.CoreCompileInputs.cache
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.dll
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\refint\Lab02-Teslin.dll
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.pdb
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.genruntimeconfig.cache
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\ref\Lab02-Teslin.dll
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Te.6E28442B.Up2Date
