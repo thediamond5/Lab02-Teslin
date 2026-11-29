@@ -14,3 +14,4 @@ C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.pdb
 C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.genruntimeconfig.cache
 C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\ref\Lab02-Teslin.dll
 C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Te.6E28442B.Up2Date
+C:\Users\Benja\Documents\Lab02-Teslin\obj\Debug\net11.0\Lab02-Teslin.sourcelink.json
